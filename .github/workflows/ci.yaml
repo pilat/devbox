@@ -23,12 +23,12 @@ jobs:
           cache: true
 
       - name: Lint (linux)
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: v2.15.0
 
       - name: Lint (darwin)
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: v2.15.0
         env:
